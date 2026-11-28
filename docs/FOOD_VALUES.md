@@ -1,0 +1,87 @@
+# Built-in food values
+
+Values are reserve points per consumed item/serving, in the order calcium, carbohydrates and vitamins. These are initial gameplay tuning values, not measured nutrition. No protein system is added. Higher priority datapacks replace any row's JSON file; see [DATAPACKS.md](DATAPACKS.md).
+
+All IDs below use `farmersdelight:`. Only edible portions are profiled; placeable feast and whole-pie blocks are not. Unlisted foods retain Human Nature's fallback. Missing item IDs in older Farmer's Delight releases are logged and skipped.
+
+| Item path | Calcium | Carbohydrates | Vitamins |
+| --- | ---: | ---: | ---: |
+| `cabbage` | 0 | 0 | 10 |
+| `tomato` | 0 | 0 | 8 |
+| `onion` | 0 | 0 | 6 |
+| `fried_egg` | 4 | 0 | 0 |
+| `milk_bottle` | 25 | 0 | 0 |
+| `hot_cocoa` | 18 | 10 | 0 |
+| `apple_cider` | 0 | 4 | 15 |
+| `melon_juice` | 0 | 3 | 12 |
+| `tomato_sauce` | 0 | 2 | 12 |
+| `wheat_dough` | 0 | 6 | 0 |
+| `raw_pasta` | 0 | 6 | 0 |
+| `pumpkin_slice` | 0 | 1 | 4 |
+| `cabbage_leaf` | 0 | 0 | 5 |
+| `minced_beef` | 0 | 0 | 0 |
+| `beef_patty` | 2 | 0 | 0 |
+| `chicken_cuts` | 0 | 0 | 0 |
+| `cooked_chicken_cuts` | 1 | 0 | 0 |
+| `bacon` | 0 | 0 | 0 |
+| `cooked_bacon` | 1 | 0 | 0 |
+| `cod_slice` | 1 | 0 | 0 |
+| `cooked_cod_slice` | 2 | 0 | 0 |
+| `salmon_slice` | 1 | 0 | 0 |
+| `cooked_salmon_slice` | 2 | 0 | 0 |
+| `mutton_chops` | 0 | 0 | 0 |
+| `cooked_mutton_chops` | 1 | 0 | 0 |
+| `ham` | 0 | 0 | 0 |
+| `smoked_ham` | 3 | 0 | 0 |
+| `pie_crust` | 2 | 12 | 0 |
+| `cake_slice` | 8 | 15 | 0 |
+| `apple_pie_slice` | 2 | 18 | 6 |
+| `sweet_berry_cheesecake_slice` | 15 | 15 | 6 |
+| `chocolate_pie_slice` | 6 | 18 | 0 |
+| `pumpkin_pie_slice` | 3 | 16 | 5 |
+| `sweet_berry_cookie` | 0 | 8 | 2 |
+| `honey_cookie` | 0 | 10 | 0 |
+| `melon_popsicle` | 0 | 5 | 10 |
+| `glow_berry_custard` | 12 | 8 | 10 |
+| `fruit_salad` | 0 | 6 | 25 |
+| `mixed_salad` | 2 | 4 | 25 |
+| `nether_salad` | 0 | 2 | 12 |
+| `barbecue_stick` | 2 | 8 | 8 |
+| `egg_sandwich` | 6 | 25 | 0 |
+| `chicken_sandwich` | 2 | 25 | 6 |
+| `hamburger` | 3 | 30 | 10 |
+| `bacon_sandwich` | 2 | 25 | 6 |
+| `mutton_wrap` | 2 | 20 | 12 |
+| `dumplings` | 2 | 25 | 8 |
+| `stuffed_potato` | 6 | 25 | 6 |
+| `cabbage_rolls` | 3 | 8 | 18 |
+| `salmon_roll` | 4 | 18 | 2 |
+| `cod_roll` | 4 | 18 | 2 |
+| `kelp_roll` | 6 | 30 | 8 |
+| `kelp_roll_slice` | 2 | 10 | 3 |
+| `cooked_rice` | 0 | 25 | 0 |
+| `bone_broth` | 20 | 0 | 0 |
+| `beef_stew` | 4 | 15 | 12 |
+| `chicken_soup` | 6 | 10 | 18 |
+| `vegetable_soup` | 2 | 10 | 25 |
+| `fish_stew` | 8 | 8 | 15 |
+| `fried_rice` | 6 | 30 | 12 |
+| `pumpkin_soup` | 10 | 12 | 18 |
+| `baked_cod_stew` | 8 | 20 | 15 |
+| `noodle_soup` | 4 | 30 | 12 |
+| `onion_soup` | 2 | 8 | 18 |
+| `bacon_and_eggs` | 8 | 0 | 0 |
+| `pasta_with_meatballs` | 4 | 35 | 10 |
+| `pasta_with_mutton_chop` | 3 | 35 | 8 |
+| `mushroom_rice` | 2 | 30 | 10 |
+| `roasted_mutton_chops` | 3 | 15 | 12 |
+| `vegetable_noodles` | 3 | 30 | 20 |
+| `steak_and_potatoes` | 3 | 30 | 10 |
+| `ratatouille` | 3 | 15 | 30 |
+| `squid_ink_pasta` | 6 | 35 | 6 |
+| `grilled_salmon` | 8 | 20 | 18 |
+| `roast_chicken` | 5 | 20 | 20 |
+| `stuffed_pumpkin` | 5 | 25 | 25 |
+| `honey_glazed_ham` | 3 | 25 | 10 |
+| `shepherds_pie` | 8 | 30 | 15 |
+| `gleaming_salad` | 4 | 10 | 30 |

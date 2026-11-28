@@ -1,0 +1,14 @@
+.gradle/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+.idea/
+.vscode/
+*.iml
+out/
+bin/
+**/run/
+**/logs/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

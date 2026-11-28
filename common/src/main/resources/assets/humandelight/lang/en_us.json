@@ -1,0 +1,9 @@
+{
+  "tooltip.humandelight.nutrition": "Per serving: Calcium +%1$s | Carbs +%2$s | Vitamins +%3$s",
+  "tooltip.humandelight.warming_meal": "Warming meal: uses Human Nature's internal warming",
+  "tooltip.humandelight.calcium_food": "Calcium food: supports Human Nature's bone recovery",
+  "tooltip.humandelight.warming": "Warms by up to %s degrees, towards 37",
+  "tooltip.humandelight.cooling": "Cools by up to %s degrees, towards 37",
+  "tooltip.humandelight.toxin_reduction": "Reduces accumulated toxins by up to %s points",
+  "tooltip.humandelight.consumption_cooldown": "Shared food/drink effect cooldown: %s seconds (when enabled)"
+}

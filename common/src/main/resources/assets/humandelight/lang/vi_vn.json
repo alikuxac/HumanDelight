@@ -1,0 +1,9 @@
+{
+  "tooltip.humandelight.nutrition": "Mỗi khẩu phần: Canxi +%1$s | Tinh bột +%2$s | Vitamin +%3$s",
+  "tooltip.humandelight.warming_meal": "Món nóng: dùng cơ chế giữ ấm bên trong của Human Nature",
+  "tooltip.humandelight.calcium_food": "Thực phẩm canxi: hỗ trợ hồi phục xương của Human Nature",
+  "tooltip.humandelight.warming": "Làm ấm tối đa %s độ, về mức 37",
+  "tooltip.humandelight.cooling": "Làm mát tối đa %s độ, về mức 37",
+  "tooltip.humandelight.toxin_reduction": "Giảm tối đa %s điểm độc tích lũy",
+  "tooltip.humandelight.consumption_cooldown": "Hồi chiêu chung hiệu ứng đồ ăn/uống: %s giây (khi được bật)"
+}

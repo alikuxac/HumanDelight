@@ -1,0 +1,37 @@
+plugins {
+    id 'java-library'
+    id 'net.minecraftforge.gradle' version '7.0.+'
+}
+
+minecraft {
+    mappings channel: 'official', version: rootProject.minecraft_version
+    runs {
+        client {
+            workingDir = file('run')
+            systemProperties['forge.logging.console.level'] = 'debug'
+            mods {
+                "${rootProject.mod_id}" {
+                    source sourceSets.main
+                    source project(':common').sourceSets.main
+                }
+            }
+        }
+        server {
+            workingDir = file('run')
+            args '--nogui'
+            mods {
+                "${rootProject.mod_id}" {
+                    source sourceSets.main
+                    source project(':common').sourceSets.main
+                }
+            }
+        }
+    }
+}
+
+repositories { minecraft.mavenizer(repositories) }
+
+dependencies {
+    implementation minecraft.dependency("net.minecraftforge:forge:${rootProject.minecraft_version}-${rootProject.forge_version}")
+    implementation project(':common')
+}
