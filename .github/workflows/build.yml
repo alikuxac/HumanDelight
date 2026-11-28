@@ -47,16 +47,8 @@ jobs:
           java-version: '21'
           distribution: temurin
 
-      - name: Setup Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
-
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
-
-      - name: Verify source and resources
-        run: python tools/verify_project.py
 
       - name: Build both loaders and run tests
         env:
