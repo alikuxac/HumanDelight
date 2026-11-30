@@ -1,8 +1,8 @@
 # Built-in food values
 
-Values are reserve points per consumed item/serving, in the order calcium, carbohydrates and vitamins. These are initial gameplay tuning values, not measured nutrition. No protein system is added. Higher priority datapacks replace any row's JSON file; see [DATAPACKS.md](DATAPACKS.md).
+Values are Human Nature reserve points awarded per consumed item or serving, in this order: calcium, carbohydrates, vitamins. They tune gameplay; they are not nutrition measurements. Human Nature does not track protein. A higher-priority datapack can replace any profile; see [DATAPACKS.md](DATAPACKS.md).
 
-All IDs below use `farmersdelight:`. Only edible portions are profiled; placeable feast and whole-pie blocks are not. Unlisted foods retain Human Nature's fallback. Missing item IDs in older Farmer's Delight releases are logged and skipped.
+All items use the `farmersdelight:` namespace. Profiles cover edible portions, not placed feasts or whole pies. Unlisted foods use Human Nature's normal tag behavior. If an item is missing from your Farmer's Delight version, Human Delight logs and skips its profile.
 
 | Item path | Calcium | Carbohydrates | Vitamins |
 | --- | ---: | ---: | ---: |

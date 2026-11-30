@@ -1,17 +1,17 @@
 # Food and drink effects
 
-Human Delight adds optional temperature and toxin effects for selected Farmer's Delight foods. These effects are separate from nutrition values and do not add items or recipes.
+Human Delight adds temperature and toxin effects to selected Farmer's Delight foods. Use a datapack to change each item's effects.
 
 ## Built-in effects
 
 | Food | Human Delight effect |
 | --- | --- |
-| farmersdelight:melon_juice | Moves body temperature 0.25 toward 37 |
-| farmersdelight:melon_popsicle | Moves body temperature 0.5 toward 37 |
+| farmersdelight:melon_juice | Cools body temperature by up to 0.25 toward 37 |
+| farmersdelight:melon_popsicle | Cools body temperature by up to 0.5 toward 37 |
 | farmersdelight:milk_bottle | Reduces toxin buildup by 15 points |
 | farmersdelight:hot_cocoa | Reduces toxin buildup by 10 points |
 
-Temperature adjustments do not move temperature past 37. Toxin buildup cannot go below zero. These are gameplay tuning values, not real-world nutrition or health measurements. Farmer's Delight's own food effects remain in place. The matching Human Nature feature must be enabled for an effect to apply.
+Temperature moves toward 37 without crossing it, and toxin buildup stops at zero. These values tune gameplay; they are not nutrition or health measurements. Farmer's Delight's effects still apply. Human Nature's matching temperature or toxin feature must be enabled.
 
 ## Customize with a datapack
 
@@ -31,9 +31,9 @@ The file can contain these fields:
       "cooldown_ticks": 200
     }
 
-- temperature_change: number from -1 to 1. A negative value cools toward 37; a positive value warms toward 37. Default: 0.
-- toxin_reduction: number from 0 to 100; reduces toxin buildup by that many points. Default: 0.
-- cooldown_ticks: integer from 20 to 12000. Default: 200 ticks. The cooldown is shared across foods with Human Delight effects for each player.
-- enabled: optional boolean. Set it to false to disable Human Delight's extra effect for that item.
+- temperature_change: amount from -1 to 1. Negative values cool toward 37; positive values warm toward 37. Defaults to 0.
+- toxin_reduction: amount from 0 to 100 removed from toxin buildup. Defaults to 0.
+- cooldown_ticks: integer from 20 to 12000. Defaults to 200 ticks. The cooldown applies to all configured foods for each player.
+- enabled: set it to false to disable Human Delight's effect for this item.
 
-The server's datapack controls multiplayer effects. Put the pack in the active world's datapacks folder and run /reload; normal datapack priority decides which file wins. To edit nutrition values instead, see the Nutrition datapack guide.
+The server's datapack controls these effects in multiplayer. Put the pack in the active world's `datapacks` folder and run `/reload`. If packs define the same profile, the higher-priority file wins. To change nutrition values, see the [nutrition datapack guide](DATAPACKS.md).

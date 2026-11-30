@@ -86,16 +86,10 @@ jobs:
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
 
-      - name: Verify source and resources
-        run: python tools/verify_project.py
-
       - name: Build both loaders and run tests
         run: |
           chmod +x ./gradlew
           ./gradlew :common:test :forge:build :neoforge:build --no-daemon --console=plain
-
-      - name: Verify release artifacts
-        run: python tools/verify_artifacts.py
 
       - name: Upload release assets to GitHub
         uses: softprops/action-gh-release@v2

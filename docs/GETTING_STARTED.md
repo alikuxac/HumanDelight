@@ -1,6 +1,6 @@
 # Getting started
 
-Human Delight adds food profiles for Farmer's Delight foods. It does not add items or recipes.
+Human Delight adds nutrition profiles for Farmer's Delight foods. Use datapacks to change nutrition values and selected foods' temperature or toxin effects.
 
 ## Install
 
@@ -10,11 +10,11 @@ Use Minecraft **1.21.1** with **Java 21** and either **Forge** or **NeoForge**. 
 - Farmer's Delight for Minecraft 1.21.1 and your chosen loader
 - Human Delight for Minecraft 1.21.1 and the same loader
 
-For multiplayer, the server and each player must use compatible copies of the required mods. Install the server's datapacks on the server; a datapack installed only on a client does not change server nutrition.
+For multiplayer, install compatible copies of the required mods on the server and each client. Put datapacks on the server; a datapack installed only on a client cannot change server nutrition.
 
 ## Change a food's nutrition with a datapack
 
-Create or edit a world datapack. In single player, put it in the world's `datapacks` folder. On a dedicated server, put it in the active world's `datapacks` folder. The datapack file path follows the food's item ID:
+Create or edit a world datapack. In single-player, put it in the world's `datapacks` folder. On a dedicated server, put it in the active world folder. Use the food's item ID to choose the file path:
 
 ```text
 data/<item namespace>/humandelight/nutrition/<item path>.json
@@ -44,7 +44,6 @@ Zero is a valid value. Setting all three to zero suppresses nutrition gains from
 }
 ```
 
-Enable the datapack, then run `/reload`. If more than one datapack defines the same file, Minecraft's higher-priority pack wins. The item's tooltip shows the resolved Human Delight profile; actual gains can still be skipped by Human Nature configuration or for creative and spectator players.
+Enable the datapack and run `/reload`. When multiple packs define the same file, Minecraft uses the higher-priority pack. Tooltips show the active Human Delight profile. Human Nature may still skip gains if its settings disable the feature or the player is in creative or spectator mode.
 
-See [all built-in food values](FOOD_VALUES.md) and the [datapack format guide](DATAPACKS.md) for more examples.
-For temperature and toxin effects, see [Food and drink effects](CONSUMPTION.md).
+See [built-in food values](FOOD_VALUES.md), the [datapack format guide](DATAPACKS.md), and the guide to [temperature and toxin effects](CONSUMPTION.md).
