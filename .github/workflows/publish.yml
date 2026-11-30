@@ -108,7 +108,7 @@ jobs:
           name: Human Delight ${{ steps.properties.outputs.mod_version }} - Forge
           version: ${{ github.event.release.tag_name }}-forge
           version-type: ${{ steps.properties.outputs.release_type }}
-          changelog: ${{ github.event.release.body }}
+          changelog: "See GitHub release: https://github.com/${{ github.repository }}/releases/tag/${{ github.event.release.tag_name }}"
           loaders: forge
           game-versions: ${{ steps.properties.outputs.mc_version }}
           java: 21
@@ -122,7 +122,7 @@ jobs:
           name: Human Delight ${{ steps.properties.outputs.mod_version }} - NeoForge
           version: ${{ github.event.release.tag_name }}-neoforge
           version-type: ${{ steps.properties.outputs.release_type }}
-          changelog: ${{ github.event.release.body }}
+          changelog: "See GitHub release: https://github.com/${{ github.repository }}/releases/tag/${{ github.event.release.tag_name }}"
           loaders: neoforge
           game-versions: ${{ steps.properties.outputs.mc_version }}
           java: 21
