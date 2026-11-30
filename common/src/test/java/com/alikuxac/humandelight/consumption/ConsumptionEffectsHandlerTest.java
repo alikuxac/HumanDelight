@@ -66,7 +66,8 @@ class ConsumptionEffectsHandlerTest {
         handler(new NatureFeatures(true, true)).onConsumption(player, new ItemStack(Items.APPLE));
         verify(temperature).setCoreTemperature(player, 38.5f);
         verify(nutrition).setToxinBuildup(player, 25f);
-        verify(sync).accept(eq(player), eq(new ConsumptionStatePayload(player.getUUID(), true, 38.5f, true, 25f)));
+        var expectedPayload = new ConsumptionStatePayload(player.getUUID(), true, 38.5f, true, 25f);
+        verify(sync).accept(eq(player), eq(expectedPayload));
         verify(nutrition, never()).modifyCalcium(any(Player.class), anyInt());
         verify(nutrition, never()).modifyCarbohydrates(any(Player.class), anyInt());
         verify(nutrition, never()).modifyVitamins(any(Player.class), anyInt());

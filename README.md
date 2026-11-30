@@ -47,6 +47,7 @@ The tooltip shows the resolved Human Delight profile. Human Nature may still ski
 - [Datapack Format](docs/DATAPACKS.md) - file format and profile fields.
 - [Food Values](docs/FOOD_VALUES.md) - built-in profiles and their values.
 - [Example Datapack](examples/datapacks/humandelight-example) - a small pack to copy and customize.
+- [Food and drink effects](docs/CONSUMPTION.md) - built-in temperature and toxin effects and how to customize them.
 
 Project documentation is published at [docs.alikuxac.xyz](https://docs.alikuxac.xyz).
 
@@ -81,4 +82,4 @@ For local development, also place compatible full Human Nature and Farmer's Deli
 
 ## License
 
-Human Delight is licensed under the [GNU Lesser General Public License v3.0](LICENSE), matching the sibling Human Nature project. The Gradle wrapper is copied unchanged from that project.
+Human Delight is licensed under the [GNU Lesser General Public License v3.0](LICENSE), matching the sibling Human Nature project. The Gradle wrapper is copied unchanged from that project. The distributed JARs include the GPL-3.0 license text for the linked Human Nature API.

@@ -47,3 +47,4 @@ Zero is a valid value. Setting all three to zero suppresses nutrition gains from
 Enable the datapack, then run `/reload`. If more than one datapack defines the same file, Minecraft's higher-priority pack wins. The item's tooltip shows the resolved Human Delight profile; actual gains can still be skipped by Human Nature configuration or for creative and spectator players.
 
 See [all built-in food values](FOOD_VALUES.md) and the [datapack format guide](DATAPACKS.md) for more examples.
+For temperature and toxin effects, see [Food and drink effects](CONSUMPTION.md).

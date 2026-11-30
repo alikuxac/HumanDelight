@@ -32,6 +32,12 @@ subprojects {
         tasks.named('jar', Jar) {
             archiveFileName = "${rootProject.mod_id}-${rootProject.mod_version}+mc${rootProject.minecraft_version}-${project.name}.jar"
             from project(':common').sourceSets.main.output
+            from(rootProject.file('LICENSE')) {
+                into 'META-INF'
+            }
+            from(rootProject.file('GPL-3.0.txt')) {
+                into 'META-INF'
+            }
             duplicatesStrategy = DuplicatesStrategy.EXCLUDE
         }
 
